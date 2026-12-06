@@ -1,0 +1,6 @@
+{
+  "name": "Parksmart",
+  "description": "College bike-parking slot booking system with a 3D scroll-through showcase, student QR reservations, gate guard verification, and admin controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

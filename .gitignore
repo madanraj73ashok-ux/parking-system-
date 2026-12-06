@@ -1,0 +1,14 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+scroll-world/
+public/assets/vid/
+*.mp4
+*.mov
+.aistudio/
+.playwright-cli/
